@@ -49,6 +49,7 @@ Online [NBViewer](https://nbviewer.jupyter.org/) can render your public notebook
 * [Nikola](https://getnikola.com/) - static site generator with Jupyter support
 * Convert to html or md with [nbconvert](https://nbconvert.readthedocs.io/en/latest/usage.html)
 * [nbinteract](https://github.com/SamLau95/nbinteract) - create interactive webpages from Jupyter Notebooks
+* [EnvBridge](https://github.com/uniqueopensource/envbridge) - Convert Python notebooks between Jupyter, Colab, Kaggle, and VS Code with per-cell migration notes.
 
 # IPython
 
