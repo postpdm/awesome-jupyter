@@ -42,6 +42,7 @@ Online [NBViewer](https://nbviewer.jupyter.org/) can render your public notebook
 * [nteract](https://github.com/nteract/nteract) - literate coding environment that supports several Jupyter kernels
 * [Hydrogen](https://github.com/nteract/hydrogen) - run code inline in Atom using Jupyter kernels
 * [JupyterHub](https://github.com/jupyterhub/jupyterhub) - Multi-user server for Jupyter notebooks
+* [Notebook Doctor](https://github.com/uniqueopensource/notebookdoctor) - Diagnose Python notebooks and review fixes cell by cell
 
 ## Convert and publish
 
